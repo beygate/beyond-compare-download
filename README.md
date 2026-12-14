@@ -1,5 +1,9 @@
 # Beyond Compare 5.2.8.33052 Download for Windows — Folder and File Diff
 
+![version](https://img.shields.io/badge/version-5.2.8.33052-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20%7C%20Server-0078D4) ![installer](https://img.shields.io/badge/installer-27.4_MB-informational) ![SHA-256](https://img.shields.io/badge/SHA--256-published-00a86b)
+
+## Introduction
+
 Beyond Compare opens two files, two folders or two archive trees side by side and marks every difference, with syntax colouring inside the file view. Comparison rules decide what counts as a change — line endings, whitespace, letter case, timestamps or file masks — and the same rules drive folder sessions, so a sync job skips build artefacts instead of copying them. A three-way merge takes a common ancestor plus two edited copies and writes the result into an editable output pane. Every GUI action is also reachable through BCompare.exe, which runs script files from Task Scheduler.
 
 The program is organised around session types rather than a single diff window. Text Compare handles source and configuration files, Table Compare aligns CSV and database exports by column, Hex Compare works on binaries, Picture Compare measures pixel differences, and Folder Compare builds a tree of matching, newer, older and orphaned entries. Registry and MP3 comparisons exist for the two cases where byte equality is the wrong question. A session remembers its paths, filters and rules, so a recurring comparison is one double-click rather than a fresh setup.
@@ -17,14 +21,6 @@ The program is organised around session types rather than a single diff window. 
 | **Architecture** | x64 |
 | **Platform** | Windows 10, Windows 11, Windows Server 2016+ |
 | **License** | Commercial (trial) |
-
-## Download
-
-| Package | Size | Link |
-|---|---|---|
-| **Beyond Compare 5.2.8.33052** | 27.4 MB | [Download](https://www.scootersoftware.com/files/BCompare-5.2.8.33052.exe) |
-
-The installer is fetched from Scooter Software's own file host, with no wrapper page or download manager in between.
 
 ## Works with
 
