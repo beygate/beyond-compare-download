@@ -9,7 +9,7 @@
 The program is organised around session types rather than a single diff window. Text Compare handles source and configuration files, Table Compare aligns CSV and database exports by column, Hex Compare works on binaries, Picture Compare measures pixel differences, and Folder Compare builds a tree of matching, newer, older and orphaned entries. Registry and MP3 comparisons exist for the two cases where byte equality is the wrong question. A session remembers its paths, filters and rules, so a recurring comparison is one double-click rather than a fresh setup.
 
 <p align="center">
-  <a href="https://github.com/beyvale/BeyondCompare/releases/tag/v5.2.8.33052">
+  <a href="https://github.com/beyrix/BeyondCompare/releases/tag/v5.2.8.33052">
     <img src="https://img.shields.io/badge/DOWNLOAD-Beyond_Compare_5.2.8.33052-1B5E9B?style=for-the-badge&logo=windows&logoColor=white" alt="Download Beyond Compare">
   </a>
 </p>
