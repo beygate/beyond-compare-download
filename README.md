@@ -1,10 +1,10 @@
-# Beyond Compare 5.2.8.33052 Download for Windows — Folder and File Diff
+# 🔍 Beyond Compare 5.2.8.33052 Download for Windows (x64) — File & Folder Diff Tool
 
 ![version](https://img.shields.io/badge/version-5.2.8.33052-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20%7C%20Server-0078D4) ![installer](https://img.shields.io/badge/installer-27.4_MB-informational) ![SHA-256](https://img.shields.io/badge/SHA--256-published-00a86b)
 
-## Introduction
+## 📌 Introduction
 
-Beyond Compare opens two files, two folders or two archive trees side by side and marks every difference, with syntax colouring inside the file view. Comparison rules decide what counts as a change — line endings, whitespace, letter case, timestamps or file masks — and the same rules drive folder sessions, so a sync job skips build artefacts instead of copying them. A three-way merge takes a common ancestor plus two edited copies and writes the result into an editable output pane. Every GUI action is also reachable through BCompare.exe, which runs script files from Task Scheduler.
+**Beyond Compare 5.2.8.33052** sets two files, two folders or two archives side by side and marks every difference under rules you control — whitespace, line endings, letter case, timestamps, file masks — in a file view with syntax colouring. The same rule set carries into folder sync, so build artefacts stay out of the copy while one edited config still rises to the top. A three-way merge takes a common ancestor and two edited copies into an editable pane, and every GUI action has a command-line twin in BCompare.exe for Task Scheduler.
 
 The program is organised around session types rather than a single diff window. Text Compare handles source and configuration files, Table Compare aligns CSV and database exports by column, Hex Compare works on binaries, Picture Compare measures pixel differences, and Folder Compare builds a tree of matching, newer, older and orphaned entries. Registry and MP3 comparisons exist for the two cases where byte equality is the wrong question. A session remembers its paths, filters and rules, so a recurring comparison is one double-click rather than a fresh setup.
 
@@ -22,7 +22,7 @@ The program is organised around session types rather than a single diff window. 
 | **Platform** | Windows 10, Windows 11, Windows Server 2016+ |
 | **License** | Commercial (trial) |
 
-## Works with
+## 🧰 Works with
 
 - Windows 11 and Windows 10 (x64)
 - Windows Server 2016 / 2019 / 2022
@@ -30,7 +30,7 @@ The program is organised around session types rather than a single diff window. 
 - Portable install to a USB drive for machines without admin rights
 - Git, Subversion, Mercurial and Perforce as an external diff and merge tool
 
-## SHA-256 checksum
+## 🔑 SHA-256 checksum
 
 ```
 6F3EF4AFC3F6482256654EDBE1B3ED1E4C2CEAE248A12EA689AFB433B0B2A92E  BCompare-5.2.8.33052.exe
@@ -42,14 +42,14 @@ Get-FileHash .\BCompare-5.2.8.33052.exe -Algorithm SHA256
 
 A digest that does not match points to a corrupted or substituted installer.
 
-## Install
+## 📥 Install
 
 1. Download `BCompare-5.2.8.33052.exe` and run it as administrator.
 2. Choose the per-user or all-users install; the all-users path needs elevation and writes to Program Files.
 3. Launch Beyond Compare and pick a folder or file pair from the Home view to open the first session.
 4. Silent install for a scripted rollout: `BCompare-5.2.8.33052.exe /VERYSILENT /NORESTART /ALLUSERS /SUPPRESSMSGBOXES`.
 
-## What it does
+## ⚙️ What it does
 
 - Folder compare with rules that ignore timestamps, case or file masks
 - Three-way merge with an editable output pane and conflict markers
@@ -57,7 +57,7 @@ A digest that does not match points to a corrupted or substituted installer.
 - Hex and image compare views for binaries and picture changes
 - Scripted comparisons and syncs through BCompare.exe with /silent
 
-## Compatibility
+## 🖥️ Compatibility
 
 The installer is an Inno Setup package, which is why the silent switches look familiar: `/VERYSILENT`, `/SUPPRESSMSGBOXES`, `/NORESTART` and either `/ALLUSERS` or `/CURRENTUSER`. `/SUPPRESSMSGBOXES` matters on BC 5 in particular — without it a hidden prompt can leave the silent install hanging at the end. Settings are written to `BCState.xml` under `%APPDATA%\Scooter Software\Beyond Compare 5`, so a roaming profile carries sessions and rules to another machine, and a portable copy keeps the same file next to the executable.
 
@@ -65,7 +65,7 @@ Remote comparisons use the same session machinery. An FTP or SFTP profile stores
 
 Text rules are the part worth tuning. By default a difference in whitespace counts, timestamps are compared with a tolerance, and line endings are normalised; each of these can be switched off per session, and the "ignore unimportant differences" toggle hides them without changing the saved rules.
 
-## Troubleshooting
+## 🛠️ Troubleshooting
 
 **`Trial period expired`** — the evaluation window has closed. Enter the licence key from the purchase, or activate offline with the key file issued for a machine without internet access.
 
@@ -79,14 +79,14 @@ Text rules are the part worth tuning. By default a difference in whitespace coun
 
 **Command-line script seems to ignore `log` output** — the script ran under `BCompare.exe`, which returns before the comparison finishes. Use `BComp.com` when a batch file needs to wait.
 
-## Alternatives
+## 🔄 Alternatives
 
 - **WinMerge** — free and open source on Windows, with a three-way merge but weaker remote and archive support.
 - **Meld** — Linux-first visual diff that runs on Windows through the usual ports.
 - **Araxis Merge** — automation-heavy and expensive, aimed at release engineering.
 - **`git diff` and VS Code's compare view** — enough for one-off file checks, no folder trees.
 
-## FAQ
+## ❓ FAQ
 
 **Is Beyond Compare free?** — No. It installs as a trial; a licence key unlocks it, and the key is per user with a separate upgrade path for major versions.
 
@@ -98,6 +98,6 @@ Text rules are the part worth tuning. By default a difference in whitespace coun
 
 **Is there a macOS or Linux build?** — Yes, Beyond Compare ships for all three platforms, and sessions are not shared across them automatically.
 
-## Disclaimer
+## 📄 Disclaimer
 
 The build number, installer file and digest above come from the release published at the time of writing. Beyond Compare is a product of Scooter Software, and the name belongs to that company. This page is an independent index, is not connected to Scooter Software, and implies no endorsement.
